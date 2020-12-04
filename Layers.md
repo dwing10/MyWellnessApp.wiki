@@ -27,7 +27,7 @@ Contains classes that set the current data service and make calls to the databas
   * Contains seed data to be loaded in at the start of the application. 
 * ### PresentationLayer
   * Views and viewmodels for UI/UX
-* ### Utilities
-  * ObservableObject class for data binding
-  * RelayCommand class for using ICommand
+## Utilities
+* ObservableObject class for data binding
+* RelayCommand class for using ICommand
 
