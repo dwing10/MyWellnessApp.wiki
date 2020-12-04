@@ -2,5 +2,5 @@
 
 ## [Overview](https://github.com/dwing10/MyWellnessApp/wiki/Overview)
 ## [Models](https://github.com/dwing10/MyWellnessApp/wiki/Models)
-## Layers
+## [Layers](https://github.com/dwing10/MyWellnessApp/wiki/Layers)
 ## Testing Documentation
