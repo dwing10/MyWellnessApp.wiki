@@ -8,6 +8,7 @@ My Wellness App uses N-Tier architecture and is comprised of the following layer
 * Presentation Layer
 
 ## Outside Sources Used
-This application uses custom controls courtesy of [Syncfusion](https://www.syncfusion.com/).
+* This application uses custom controls courtesy of [Syncfusion](https://www.syncfusion.com/).
+* Uses User Controls to dynamically update the dashboard window.
 
 ## [Video Demonstration](https://www.screencast.com/t/rCxlNErD8D)
