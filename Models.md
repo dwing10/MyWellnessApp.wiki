@@ -6,6 +6,7 @@ The following is a breakdown of the models used in MyWellnessApp:
   * Name (string) 
   * Username (string)
   * Password (string)
+  * PhysicalActivities (PhysicalActivity)
   * Task (Task)
 * **PhysicalActivity**
   * ID (int)
